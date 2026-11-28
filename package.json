@@ -1,0 +1,46 @@
+{
+  "name": "kelvbot",
+  "version": "1.9.8",
+  "description": "KELVBOT: a self-hosted WhatsApp bot with 500+ commands (music and video, AI chat, stickers, games, group tools)",
+  "keywords": [
+    "whatsapp",
+    "whatsapp-bot",
+    "baileys",
+    "bot",
+    "nodejs",
+    "multi-device",
+    "sticker-maker",
+    "youtube-downloader",
+    "ai-chatbot",
+    "group-management"
+  ],
+  "homepage": "https://kelmatixs.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kelmatixs/KELVHOST-OFFICIAL.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kelmatixs/KELVHOST-OFFICIAL/issues"
+  },
+  "author": "KELMATIXS",
+  "license": "SEE LICENSE IN README.md",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@kelvdra/scraper": "latest",
+    "@pontalabs/ytdl": "latest",
+    "adm-zip": "^0.5.16",
+    "baileys": "latest",
+    "dotenv": "^18.0.10",
+    "pino": "^9.4.0",
+    "sharp": "^0.34.0"
+  },
+  "optionalDependencies": {
+    "ffmpeg-static": "^5.2.0"
+  }
+}
