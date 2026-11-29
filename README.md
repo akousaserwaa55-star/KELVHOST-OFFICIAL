@@ -12,7 +12,7 @@
 [![Get Session](https://img.shields.io/badge/Get%20Session-Pair%20Now-C9A227?style=for-the-badge)](https://kelmatixs.vercel.app)
 [![Node](https://img.shields.io/badge/Node.js-%E2%89%A5%2020-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
 
-[![Version](https://img.shields.io/badge/version-1.9.3-4aa8ff?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.9.9.5-4aa8ff?style=flat-square)](CHANGELOG.md)
 [![Commands](https://img.shields.io/badge/commands-529-3ef0b6?style=flat-square)](docs/commands.json)
 [![Stars](https://img.shields.io/github/stars/KELMATIXS/KELVHOST?style=flat-square&color=a77bff)](https://github.com/KELMATIXS/KELVHOST/stargazers)
 [![Forks](https://img.shields.io/github/forks/KELMATIXS/KELVHOST?style=flat-square&color=a77bff)](https://github.com/KELMATIXS/KELVHOST/fork)
@@ -29,48 +29,11 @@
 
 KELVBOT runs on **your own WhatsApp number**. You pair it once, deploy it on a host, and it answers commands in your chats and groups. There is nothing to code: pick a menu style, set a prefix (or none), choose a language, and go.
 
-<table>
-<tr>
-<td width="33%" valign="top">
+<div align="center">
 
-### 🎵 Music and video
-Search or paste a link: `.play`, `.ytmp3`, `.ytmp4`, `.tiktok` and more.
+<img src="docs/features.svg" alt="Features: music and video, AI, stickers, games, group tools, tools and info" width="100%">
 
-</td>
-<td width="33%" valign="top">
-
-### 🤖 AI
-Chat with memory and personas, image generation, describe pictures, writing and study helpers.
-
-</td>
-<td width="33%" valign="top">
-
-### 🖼 Stickers
-Photos, videos and text to stickers, re-pack with your own name, effects, saved sticker packs.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🎮 Games
-Trivia, word games, tic-tac-toe, hangman, slots and **Destroy the Ship** (battleship, in a group or in private).
-
-</td>
-<td valign="top">
-
-### 🛡 Group tools
-56 group commands and 32 anti-spam, anti-link and moderation commands.
-
-</td>
-<td valign="top">
-
-### 🧰 Tools and info
-Converters, text tools, weather, QR codes, translation, lookups: 220+ everyday helpers.
-
-</td>
-</tr>
-</table>
+</div>
 
 **529 commands in total.** Send `.menu` once the bot is connected. The public list is also in [`docs/commands.json`](docs/commands.json).
 
@@ -78,51 +41,23 @@ Converters, text tools, weather, QR codes, translation, lookups: 220+ everyday h
 
 ## 🔥 Fan favourites
 
-The commands people install KELVBOT for. 🌐 = anyone can use it, 🔑 = the bot owner.
+The commands people install KELVBOT for. **ANYONE** means everyone can use it, **OWNER** means the bot owner.
 
-### 👁 View once, saved
+<div align="center">
 
-| | Command | What it does |
-|---|---|---|
-| 🔑 | **`.vv`** | Reply to a view-once photo, video or voice note and the bot saves it to **your own chat**. Nobody sees you do it. |
-| 🔑 | **Reply with an emoji** | Faster than typing: reply to the view-once with **👍 😂 😭 🥳 😎 🎉 🎯 🚀 💾 📥** and it is saved. |
-| 🔑 | **Reply with a sticker** | Any sticker works as the save button too. |
-| 🔑 | **`.autoviewonce on`** | Fully automatic: every view-once sent to the bot lands in your chat, no reply needed. |
-| 🌐 | **`.antiviewonce on`** | Shows view-once media openly in the chat (group admins, or the owner in private). |
+<img src="docs/favourites.svg" alt="Fan favourites: .vv, emoji and sticker save, autoviewonce, getpp, autostatus, sticker commands" width="100%">
 
-### 🖼 Pictures and statuses
-
-| | Command | What it does |
-|---|---|---|
-| 🌐 | **`.getpp`** | Full-size profile picture of whoever you reply to or @mention. Or of the chat you are in. |
-| 🔑 | **`.autostatus on`** | Saves every photo and video status to your chat. |
-| 🔑 | **`.autoviewstatus on`** · **`.autolikestatus on`** | Watches statuses for you and leaves a ❤️. |
-| 🌐 | **`.antidelete on`** | Shows messages people delete. |
-
-### 🎨 Stickers
-
-| | Command | What it does |
-|---|---|---|
-| 🌐 | **`.sticker`** | Photo, short video or GIF to sticker. Add `crop`, `circle`, or `pack \| author`. |
-| 🌐 | **`.take My Pack \| My Name`** | Steal a sticker and re-pack it under your name. |
-| 🌐 | **`.toimg`** · **`.savesticker`** | Sticker back to a picture, or to a downloadable `.webp` file. |
-| 🌐 | **`.ttp`** · **`.smeme`** · **`.qrsticker`** | Text, meme and QR-code stickers. |
-| 🌐 | **`.spack`** | Build your own sticker packs: add, get, list. |
-| 🔑 | **`.autosticker all`** | Every picture sent to the bot turns into a sticker on its own. |
+</div>
 
 <img src="docs/divider.svg" alt="" width="100%">
 
-## 🆕 What's new in 1.9.3
+## 🆕 What's new in 1.9.9.5
 
-| | |
-|---|---|
-| 👥 **Clear roles** | Everyone, the owner of each bot, and the project creator now have separate access. See [Who can do what](#-who-can-do-what). |
-| 📜 **One continuous menu** | After the normal sections the menu continues with **AUTOS** and **OWNER** for the bot's owner (and **OWNERMENU** for the creator). No hint lines, no second page. |
-| 🔤 **No-prefix mode** | `.setprefix none` and commands work by just typing their name: `menu`, `ping`, `play song name`. |
-| 🌍 **Bot language** | `.setlang french` and the bot's own replies come out in French. 46 languages. `.setlang english` switches it off. |
-| 🔒 **Private mode that works** | `.setmode private` now works everywhere for the owner: in DMs, in groups, and in other people's chats. |
-| 👑 **Sudo users** | `.addsudo`, `.removesudo`, `.sudo`: let someone you trust use your owner commands. |
-| 📲 **Pairing fixes** | The terminal asks for a fresh code when one expires, and `.pair` falls back to pairing straight from the bot if the website is down. |
+<div align="center">
+
+<img src="docs/whatsnew.svg" alt="What's new in 1.9.9.5: roles, one continuous menu, no-prefix mode, bot language, private mode, sudo, pairing fixes" width="100%">
+
+</div>
 
 <img src="docs/divider.svg" alt="" width="100%">
 
@@ -196,11 +131,11 @@ Keep it running in the background: `npm install -g pm2 && pm2 start index.js --n
 
 KELVBOT has three levels of access. The level is decided from the sender WhatsApp reports for each message, never from text someone types.
 
-| Level | Who | What they can use |
-|---|---|---|
-| 🌐 **Everyone** | Anyone who talks to the bot | The public sections of the menu: music, AI, stickers, games, tools, info, fun, group commands, `.pair`, `.tourl`, `.spack`, `.sudo` (view) |
-| 👤 **Bot owner** | The WhatsApp account the bot is paired to, plus anyone added with `.addsudo` | Everything above plus the **AUTOS** and **OWNER** sections: settings, prefix, language, mode, auto features, anti features, update, restart, block, join and leave |
-| 🛡 **Creator** | The project creator (KELMATIXS), on every copy of the bot | Everything above plus the **OWNERMENU** section |
+<div align="center">
+
+<img src="docs/roles.svg" alt="Three access levels: Everyone, Bot owner, Creator" width="100%">
+
+</div>
 
 **Creator-only commands** (they belong to the project, not to each deployment): API keys and cookies (`.setkey`, `.keys`, `.apicheck`, `.setytcookies`), AI persona and training (`.persona`, `.train`, `.untrain`, `.traininglist`), `.broadcast`, `.requiregroup`, `.pairedusers`, and the server tools `.backup`, `.restore`, `.maintenance`, `.listgroups`, `.sysinfo`, `.stats`.
 
@@ -215,16 +150,11 @@ Only the **real owner** can add or remove sudo users. Sudo users can run owner c
 
 Most settings are changed **from WhatsApp by the bot owner**:
 
-| Command | What it does |
-|---|---|
-| `.setprefix !` | Change the command prefix (up to 3 characters) |
-| `.setprefix none` | **No prefix at all.** Just type `menu`, `ping`, `play song name` |
-| `.setlang french` | The **bot speaks French**: every reply it sends. Also: Spanish, Portuguese, Arabic, Swahili, Hausa, Yoruba, Twi and more. `.setlang english` to go back |
-| `.setmode private` | Only the owner (and sudo users) can use commands, in DMs and groups. `.setmode public` opens it again |
-| `.addsudo 233501234567` | Give a trusted person owner commands. Or reply to them, or @mention them |
-| `.removesudo` · `.sudo` | Take access away, or see who has it |
-| `.settings` | See everything at a glance |
-| `.update` | Update the bot to the newest release |
+<div align="center">
+
+<img src="docs/settings.svg" alt="Settings you change from WhatsApp" width="100%">
+
+</div>
 
 Host settings, such as your session ID and API keys, are environment variables:
 
