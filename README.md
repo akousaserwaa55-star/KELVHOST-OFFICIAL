@@ -76,6 +76,42 @@ Converters, text tools, weather, QR codes, translation, lookups: 220+ everyday h
 
 <img src="docs/divider.svg" alt="" width="100%">
 
+## 🔥 Fan favourites
+
+The commands people install KELVBOT for. 🌐 = anyone can use it, 🔑 = the bot owner.
+
+### 👁 View once, saved
+
+| | Command | What it does |
+|---|---|---|
+| 🔑 | **`.vv`** | Reply to a view-once photo, video or voice note and the bot saves it to **your own chat**. Nobody sees you do it. |
+| 🔑 | **Reply with an emoji** | Faster than typing: reply to the view-once with **👍 😂 😭 🥳 😎 🎉 🎯 🚀 💾 📥** and it is saved. |
+| 🔑 | **Reply with a sticker** | Any sticker works as the save button too. |
+| 🔑 | **`.autoviewonce on`** | Fully automatic: every view-once sent to the bot lands in your chat, no reply needed. |
+| 🌐 | **`.antiviewonce on`** | Shows view-once media openly in the chat (group admins, or the owner in private). |
+
+### 🖼 Pictures and statuses
+
+| | Command | What it does |
+|---|---|---|
+| 🌐 | **`.getpp`** | Full-size profile picture of whoever you reply to or @mention. Or of the chat you are in. |
+| 🔑 | **`.autostatus on`** | Saves every photo and video status to your chat. |
+| 🔑 | **`.autoviewstatus on`** · **`.autolikestatus on`** | Watches statuses for you and leaves a ❤️. |
+| 🌐 | **`.antidelete on`** | Shows messages people delete. |
+
+### 🎨 Stickers
+
+| | Command | What it does |
+|---|---|---|
+| 🌐 | **`.sticker`** | Photo, short video or GIF to sticker. Add `crop`, `circle`, or `pack \| author`. |
+| 🌐 | **`.take My Pack \| My Name`** | Steal a sticker and re-pack it under your name. |
+| 🌐 | **`.toimg`** · **`.savesticker`** | Sticker back to a picture, or to a downloadable `.webp` file. |
+| 🌐 | **`.ttp`** · **`.smeme`** · **`.qrsticker`** | Text, meme and QR-code stickers. |
+| 🌐 | **`.spack`** | Build your own sticker packs: add, get, list. |
+| 🔑 | **`.autosticker all`** | Every picture sent to the bot turns into a sticker on its own. |
+
+<img src="docs/divider.svg" alt="" width="100%">
+
 ## 🆕 What's new in 1.9.3
 
 | | |
