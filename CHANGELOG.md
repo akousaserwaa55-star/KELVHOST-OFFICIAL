@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.9.3
+## 1.9.8
 
 ### Repository
 - New folder layout: `src/core`, `src/lib`, `src/commands`, `scripts` and `docs`; only the entry point and deployment files stay in the root.
