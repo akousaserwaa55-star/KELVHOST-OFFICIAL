@@ -12,7 +12,7 @@
 [![Get Session](https://img.shields.io/badge/Get%20Session-Pair%20Now-C9A227?style=for-the-badge)](https://kelmatixs.vercel.app)
 [![Node](https://img.shields.io/badge/Node.js-%E2%89%A5%2020-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
 
-[![Version](https://img.shields.io/badge/version-1.9.9.5-4aa8ff?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.9.3-4aa8ff?style=flat-square)](CHANGELOG.md)
 [![Commands](https://img.shields.io/badge/commands-529-3ef0b6?style=flat-square)](docs/commands.json)
 [![Stars](https://img.shields.io/github/stars/KELMATIXS/KELVHOST?style=flat-square&color=a77bff)](https://github.com/KELMATIXS/KELVHOST/stargazers)
 [![Forks](https://img.shields.io/github/forks/KELMATIXS/KELVHOST?style=flat-square&color=a77bff)](https://github.com/KELMATIXS/KELVHOST/fork)
@@ -76,7 +76,7 @@ Converters, text tools, weather, QR codes, translation, lookups: 220+ everyday h
 
 <img src="docs/divider.svg" alt="" width="100%">
 
-## 🆕 What's new in 1.9.9.5
+## 🆕 What's new in 1.9.3
 
 | | |
 |---|---|
