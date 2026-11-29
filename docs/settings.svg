@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 652" width="1200" height="652" role="img" aria-label="Settings you change from WhatsApp">
+<title>Settings you change from WhatsApp</title>
+<defs>
+<linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080d20"/><stop offset="1" stop-color="#11143a"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3ef0b6"/><stop offset="0.5" stop-color="#4aa8ff"/><stop offset="1" stop-color="#a77bff"/></linearGradient>
+<linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#9fc2ff" stop-opacity="0.16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="clip"><rect width="1200" height="652" rx="20"/></clipPath>
+</defs>
+<style>
+text{font-family:'Segoe UI','SF Pro Display',-apple-system,Helvetica,Arial,sans-serif}
+.in{opacity:0;animation:in .75s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.inl{opacity:0;animation:inl .75s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes inl{from{opacity:0;transform:translateX(-26px)}to{opacity:1;transform:none}}
+.run{fill:none;stroke:url(#acc);stroke-width:2;stroke-linecap:round;stroke-dasharray:10 90;animation:run 7s linear infinite}
+@keyframes run{to{stroke-dashoffset:-100}}
+.sweep{animation:sweep 6s ease-in-out infinite}
+@keyframes sweep{0%,25%{transform:translateX(-400px)}75%,100%{transform:translateX(1300px)}}
+.pulse{animation:pl 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pl{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.7);opacity:.35}}
+.h{font-size:30px;font-weight:800;fill:#f1f5ff}
+.t{font-size:19px;font-weight:700;fill:#f1f5ff}
+.d{font-size:15.5px;fill:#a9b8e4}
+.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:15px;font-weight:600;fill:#d7e4ff}
+.pill{font-size:11.5px;font-weight:800;letter-spacing:1px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="652" fill="url(#pbg)"/>
+<rect x="0.5" y="0.5" width="1199" height="651" rx="20" fill="none" stroke="#7aa2ff" stroke-opacity="0.22"/>
+<g transform="translate(40 52)"><g class="in" style="animation-delay:0.0s"><circle class="pulse" cx="6" cy="-10" r="5" fill="#3ef0b6"/><text class="h" x="22" y="0">Settings from WhatsApp</text><text class="d" x="24" y="26">Sent by the bot owner</text></g></g>
+<g transform="translate(40 100)"><g class="inl" style="animation-delay:0.20s">
+<rect width="1120" height="44" rx="12" fill="#ffffff" fill-opacity="0.05"/><rect width="4" height="44" rx="2" fill="url(#acc)"/>
+<rect x="20" y="7" width="140" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="27">.setprefix !</text>
+<text class="d" x="440" y="27">Change the command prefix (up to 3 characters)</text></g></g>
+<g transform="translate(40 152)"><g class="inl" style="animation-delay:0.31s">
+<rect width="1120" height="44" rx="12" fill="#ffffff" fill-opacity="0.03"/><rect width="4" height="44" rx="2" fill="url(#acc)"/>
+<rect x="20" y="7" width="167" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="27">.setprefix none</text>
+<text class="d" x="440" y="27">No prefix at all: just type menu, ping, play song name</text></g></g>
+<g transform="translate(40 204)"><g class="inl" style="animation-delay:0.42s">
+<rect width="1120" height="44" rx="12" fill="#ffffff" fill-opacity="0.05"/><rect width="4" height="44" rx="2" fill="url(#acc)"/>
+<rect x="20" y="7" width="167" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="27">.setlang french</text>
+<text class="d" x="440" y="27">The bot speaks French: every reply it sends. 46 languages. .setlang english to go back</text></g></g>
+<g transform="translate(40 256)"><g class="inl" style="animation-delay:0.53s">
+<rect width="1120" height="56" rx="12" fill="#ffffff" fill-opacity="0.03"/><rect width="4" height="56" rx="2" fill="url(#acc)"/>
+<rect x="20" y="13" width="176" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="33">.setmode private</text>
+<text class="d" x="440" y="23">Only the owner and sudo users can use commands, in DMs and groups. .setmode public</text><text class="d" x="440" y="43">reopens it</text></g></g>
+<g transform="translate(40 320)"><g class="inl" style="animation-delay:0.64s">
+<rect width="1120" height="44" rx="12" fill="#ffffff" fill-opacity="0.05"/><rect width="4" height="44" rx="2" fill="url(#acc)"/>
+<rect x="20" y="7" width="222" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="27">.addsudo 233501234567</text>
+<text class="d" x="440" y="27">Give a trusted person owner commands. Or reply to them, or @mention them</text></g></g>
+<g transform="translate(40 372)"><g class="inl" style="animation-delay:0.75s">
+<rect width="1120" height="44" rx="12" fill="#ffffff" fill-opacity="0.03"/><rect width="4" height="44" rx="2" fill="url(#acc)"/>
+<rect x="20" y="7" width="222" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="27">.removesudo  ·  .sudo</text>
+<text class="d" x="440" y="27">Take access away, or see who has it</text></g></g>
+<g transform="translate(40 424)"><g class="inl" style="animation-delay:0.86s">
+<rect width="1120" height="44" rx="12" fill="#ffffff" fill-opacity="0.05"/><rect width="4" height="44" rx="2" fill="url(#acc)"/>
+<rect x="20" y="7" width="277" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="27">.setbotname · .setownername</text>
+<text class="d" x="440" y="27">Put your own names on the menu. For show only: it never gives anyone access</text></g></g>
+<g transform="translate(40 476)"><g class="inl" style="animation-delay:0.97s">
+<rect width="1120" height="44" rx="12" fill="#ffffff" fill-opacity="0.03"/><rect width="4" height="44" rx="2" fill="url(#acc)"/>
+<rect x="20" y="7" width="167" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="27">.copybutton off</text>
+<text class="d" x="440" y="27">Turn the Copy button under translations and AI answers on or off</text></g></g>
+<g transform="translate(40 528)"><g class="inl" style="animation-delay:1.08s">
+<rect width="1120" height="44" rx="12" fill="#ffffff" fill-opacity="0.05"/><rect width="4" height="44" rx="2" fill="url(#acc)"/>
+<rect x="20" y="7" width="112" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="27">.settings</text>
+<text class="d" x="440" y="27">See everything at a glance</text></g></g>
+<g transform="translate(40 580)"><g class="inl" style="animation-delay:1.19s">
+<rect width="1120" height="44" rx="12" fill="#ffffff" fill-opacity="0.03"/><rect width="4" height="44" rx="2" fill="url(#acc)"/>
+<rect x="20" y="7" width="94" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="34" y="27">.update</text>
+<text class="d" x="440" y="27">Update the bot to the newest release</text></g></g><rect class="sweep" x="0" y="0" width="300" height="652" fill="url(#sw)" transform="skewX(-18)"/>
+</g></svg>

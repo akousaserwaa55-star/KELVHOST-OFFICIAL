@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="KELVBOT: a self-hosted WhatsApp bot">
+  <title>KELVBOT</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060a16"/><stop offset="0.55" stop-color="#0b1230"/><stop offset="1" stop-color="#150c33"/>
+    </linearGradient>
+    <linearGradient id="tg" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#3ef0b6"/><stop offset="0.5" stop-color="#4aa8ff"/><stop offset="1" stop-color="#a77bff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.35 0;0.35 0;-0.35 0" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3ef0b6" stop-opacity="0"/><stop offset="0.5" stop-color="#4aa8ff"/><stop offset="1" stop-color="#a77bff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <filter id="glow" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="14" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#7aa2ff" stroke-opacity="0.07"/></pattern>
+    <clipPath id="tc"><text x="600" y="190" text-anchor="middle" font-size="118" font-weight="800" letter-spacing="8" font-family="'Segoe UI','SF Pro Display',-apple-system,Helvetica,Arial,sans-serif">KELVBOT</text></clipPath>
+    <clipPath id="card"><rect width="1200" height="360" rx="22"/></clipPath>
+  </defs>
+  <style>
+    text{font-family:'Segoe UI','SF Pro Display',-apple-system,Helvetica,Arial,sans-serif}
+    .sub{font-size:27px;font-weight:500;fill:#c9d4f5;opacity:0;letter-spacing:1.5px}
+    .s1{animation:cyc 12s infinite}.s2{animation:cyc 12s 3s infinite}.s3{animation:cyc 12s 6s infinite}.s4{animation:cyc 12s 9s infinite}
+    @keyframes cyc{0%{opacity:0;transform:translateY(10px)}5%{opacity:1;transform:translateY(0)}22%{opacity:1;transform:translateY(0)}27%{opacity:0;transform:translateY(-10px)}100%{opacity:0}}
+    .b{opacity:0.16;animation:fl 11s linear infinite}
+    .b2{animation-duration:14s;animation-delay:-4s}.b3{animation-duration:9s;animation-delay:-7s}.b4{animation-duration:13s;animation-delay:-2s}.b5{animation-duration:16s;animation-delay:-10s}
+    @keyframes fl{0%{transform:translateY(400px);opacity:0}15%{opacity:0.18}85%{opacity:0.18}100%{transform:translateY(-20px);opacity:0}}
+    .pulse{animation:pl 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes pl{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.9);opacity:0.25}}
+    .chip{font-size:17px;font-weight:600;fill:#dbe6ff;letter-spacing:0.5px}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.s1{opacity:1}}
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+
+    <!-- aurora -->
+    <g filter="url(#blur)">
+      <circle r="150" fill="#1fe0a5" opacity="0.30"><animate attributeName="cx" values="160;420;160" dur="14s" repeatCount="indefinite"/><animate attributeName="cy" values="80;240;80" dur="11s" repeatCount="indefinite"/></circle>
+      <circle r="170" fill="#3b82ff" opacity="0.32"><animate attributeName="cx" values="640;860;640" dur="16s" repeatCount="indefinite"/><animate attributeName="cy" values="300;120;300" dur="13s" repeatCount="indefinite"/></circle>
+      <circle r="150" fill="#9b6bff" opacity="0.30"><animate attributeName="cx" values="1060;800;1060" dur="15s" repeatCount="indefinite"/><animate attributeName="cy" values="90;260;90" dur="12s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- drifting chat bubbles -->
+    <g fill="#9fc2ff">
+      <g transform="translate(90 0)"><g class="b"><path d="M0 0h56a10 10 0 0 1 10 10v26a10 10 0 0 1-10 10H18l-12 12v-12H0z"/></g></g>
+      <g transform="translate(330 0)"><g class="b b2"><path d="M0 0h44a10 10 0 0 1 10 10v20a10 10 0 0 1-10 10H14l-10 10v-10H0z"/></g></g>
+      <g transform="translate(790 0)"><g class="b b3"><path d="M0 0h60a10 10 0 0 1 10 10v28a10 10 0 0 1-10 10H20l-12 12v-12H0z"/></g></g>
+      <g transform="translate(1010 0)"><g class="b b4"><path d="M0 0h46a10 10 0 0 1 10 10v22a10 10 0 0 1-10 10H16l-10 10v-10H0z"/></g></g>
+      <g transform="translate(560 0)"><g class="b b5"><path d="M0 0h40a10 10 0 0 1 10 10v18a10 10 0 0 1-10 10H12l-9 9v-9H0z"/></g></g>
+    </g>
+
+    <!-- title -->
+    <g filter="url(#glow)"><text x="600" y="190" text-anchor="middle" font-size="118" font-weight="800" letter-spacing="8" fill="url(#tg)">KELVBOT</text></g>
+    <g clip-path="url(#tc)">
+      <rect x="-300" y="60" width="260" height="170" fill="url(#shine)" transform="skewX(-20)">
+        <animate attributeName="x" values="-300;1500" dur="5.5s" repeatCount="indefinite" keyTimes="0;1" calcMode="spline" keySplines="0.4 0 0.2 1"/>
+      </rect>
+    </g>
+    <rect x="360" y="212" width="480" height="3" rx="1.5" fill="url(#line)"/>
+
+    <!-- cycling tagline -->
+    <text class="sub s1" x="600" y="262" text-anchor="middle">Music and video, one message away</text>
+    <text class="sub s2" x="600" y="262" text-anchor="middle">AI chat with memory and personas</text>
+    <text class="sub s3" x="600" y="262" text-anchor="middle">Stickers, games and group tools</text>
+    <text class="sub s4" x="600" y="262" text-anchor="middle">Self-hosted on your own number</text>
+
+    <!-- chips -->
+    <g>
+      <rect x="352" y="296" width="150" height="34" rx="17" fill="#ffffff" fill-opacity="0.06" stroke="#7aa2ff" stroke-opacity="0.35"/>
+      <circle class="pulse" cx="376" cy="313" r="5" fill="#3ef0b6"/><text class="chip" x="392" y="319">Online 24/7</text>
+      <rect x="516" y="296" width="168" height="34" rx="17" fill="#ffffff" fill-opacity="0.06" stroke="#7aa2ff" stroke-opacity="0.35"/>
+      <text class="chip" x="600" y="319" text-anchor="middle">529 commands</text>
+      <rect x="698" y="296" width="150" height="34" rx="17" fill="#ffffff" fill-opacity="0.06" stroke="#7aa2ff" stroke-opacity="0.35"/>
+      <text class="chip" x="773" y="319" text-anchor="middle">v1.9.3</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="359" rx="22" fill="none" stroke="#7aa2ff" stroke-opacity="0.25"/>
+</svg>
