@@ -14,10 +14,10 @@
 
 [![Version](https://img.shields.io/badge/version-1.9.3-4aa8ff?style=flat-square)](CHANGELOG.md)
 [![Commands](https://img.shields.io/badge/commands-529-3ef0b6?style=flat-square)](docs/commands.json)
-[![Stars](https://img.shields.io/github/stars/KELMATIXS/KELVHOST?style=flat-square&color=a77bff)](https://github.com/KELMATIXS/KELVHOST/stargazers)
-[![Forks](https://img.shields.io/github/forks/KELMATIXS/KELVHOST?style=flat-square&color=a77bff)](https://github.com/KELMATIXS/KELVHOST/fork)
-[![Last commit](https://img.shields.io/github/last-commit/KELMATIXS/KELVHOST?style=flat-square&color=4aa8ff)](https://github.com/KELMATIXS/KELVHOST/commits/main)
-[![CI](https://github.com/KELMATIXS/KELVHOST/actions/workflows/ci.yml/badge.svg)](https://github.com/KELMATIXS/KELVHOST/actions)
+[![Stars](https://img.shields.io/github/stars/KELMATIXS/KELVHOST?style=flat-square&color=a77bff)](https://github.com/kelmatixs/KELVHOST-OFFICIAL/stargazers)
+[![Forks](https://img.shields.io/github/forks/KELMATIXS/KELVHOST?style=flat-square&color=a77bff)](https://github.com/kelmatixs/KELVHOST-OFFICIAL/fork)
+[![Last commit](https://img.shields.io/github/last-commit/KELMATIXS/KELVHOST?style=flat-square&color=4aa8ff)](https://github.com/kelmatixs/KELVHOST-OFFICIAL/commits/main)
+[![CI](https://github.com/kelmatixs/KELVHOST-OFFICIAL/actions/workflows/ci.yml/badge.svg)](https://github.com/kelmatixs/KELVHOST-OFFICIAL/actions)
 
 [**Get your session**](https://kelmatixs.vercel.app) &nbsp;·&nbsp; [**Deploy guide**](docs/DEPLOY.md) &nbsp;·&nbsp; [**Configuration**](docs/CONFIGURATION.md) &nbsp;·&nbsp; [**Troubleshooting**](docs/TROUBLESHOOTING.md) &nbsp;·&nbsp; [**Community**](https://chat.whatsapp.com/D1cxu219TR70FRzITua3Eo?s=cl&p=a&iam=2)
 
@@ -41,7 +41,7 @@ KELVBOT runs on **your own WhatsApp number**. You pair it once, deploy it on a h
 
 ## 🔥 Fan favourites
 
-The commands people install KELVBOT for. **ANYONE** means everyone can use it, **OWNER** means the bot owner.
+The commands people install KELVBOT for. **ANYONE** means everyone can use it. **YOU** means the person who paired that bot: so every user gets these on their own bot, they just are not open to strangers in a chat.
 
 <div align="center">
 
@@ -55,7 +55,7 @@ The commands people install KELVBOT for. **ANYONE** means everyone can use it, *
 
 <div align="center">
 
-<img src="docs/whatsnew.svg" alt="What's new in 1.9.9.5: roles, one continuous menu, no-prefix mode, bot language, private mode, sudo, pairing fixes" width="100%">
+<img src="docs/whatsnew.svg" alt="What's new in 1.9.3: roles, one continuous menu, no-prefix mode, bot language, private mode, sudo, pairing fixes" width="100%">
 
 </div>
 
@@ -72,15 +72,15 @@ The commands people install KELVBOT for. **ANYONE** means everyone can use it, *
 > [!WARNING]
 > **Your session ID is a password.** Anyone who has it can use your WhatsApp account. Never post it in an issue, a group or a screenshot.
 
-No website? Message any KELVBOT in a **DM** with `.pair 233xxxxxxxxx` (your number, country code first) and it sends you a session ID. Or start the bot without one and choose *pairing code* in the console.
+No website? Message any KELVBOT in a **DM** with `.pair 233501234567` (your number, country code first) and it sends you a session ID. Or start the bot without one and choose *pairing code* in the console.
 
 ### 2. Deploy
 
 <div align="center">
 
-[![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/KELMATIXS/KELVHOST)
+[![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/kelmatixs/KELVHOST-OFFICIAL)
 &nbsp;
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/KELMATIXS/KELVHOST)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/kelmatixs/KELVHOST-OFFICIAL)
 
 </div>
 
@@ -115,7 +115,7 @@ Send **`.menu`** to the bot. On the first connection it also sends a welcome mes
 Needs **Node.js 20 or newer**. `ffmpeg` is installed through `ffmpeg-static` when possible (needed for stickers, voice notes and video).
 
 ```bash
-git clone https://github.com/KELMATIXS/KELVHOST.git
+git clone https://github.com/kelmatixs/KELVHOST-OFFICIAL.git
 cd KELVHOST
 npm install
 SESSION_ID="KELV~XXXX-XXXX-XXXX-XXXX" npm start
@@ -166,6 +166,8 @@ Host settings, such as your session ID and API keys, are environment variables:
 | `WA_BROWSER` | No | `web` or `macos` to use a browser identity instead of Android (needs a re-pair) |
 | `TZ`, `FFMPEG_PATH`, ... | No | Everything else: [docs/CONFIGURATION.md](docs/CONFIGURATION.md) |
 | `GROQ_API_KEY` and other AI keys | No | Fast AI answers. Groq is free: see [docs/API_KEYS.md](docs/API_KEYS.md) |
+| `YT_COOKIES_URL` or `YT_COOKIES_B64` | No | Fresh YouTube cookies for `.play` and video downloads. Re-read every 6 hours, so one update renews every bot |
+| `AI_KNOWLEDGE_URL` | No | A plain text file, one fact per line, that teaches every copy of the AI at once |
 
 A ready-to-copy list is in [`.env.example`](.env.example).
 
@@ -197,6 +199,16 @@ Who may run which command lives in one place: `src/core/roles.js`.
 ## 🔄 Updating
 
 The bot owner sends **`.update`**: the bot checks the latest GitHub release, installs it and restarts (press Restart on your host if it does not come back). Your `data/` folder is kept. If you forked the project, publish a release in your fork and change `REPO` and `REPOS` in `src/core/meta.js`.
+
+### Changing the version (maintainers)
+
+One command updates `package.json`, the README badge and both banners (`docs/banner.svg`, `docs/whatsnew.svg`):
+
+```bash
+npm run version:set -- 1.9.4
+```
+
+Commit, then publish a GitHub release tagged `v1.9.4`. Bots update from that release with `.update`.
 
 ## 🛠 Contributing
 
