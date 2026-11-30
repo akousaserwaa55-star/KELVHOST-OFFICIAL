@@ -11,7 +11,7 @@
 [![Stars](https://img.shields.io/github/stars/KELMATIXS/KELVHOST?style=social)](https://github.com/kelmatixs/KELVHOST-OFFICIAL/stargazers)
 [![Forks](https://img.shields.io/github/forks/KELMATIXS/KELVHOST?style=social)](https://github.com/kelmatixs/KELVHOST-OFFICIAL/fork)
 [![Last commit](https://img.shields.io/github/last-commit/KELMATIXS/KELVHOST?color=blue)](https://github.com/kelmatixs/KELVHOST-OFFICIAL/commits/main)
-[![CI](https://github.com/kelmatixs/KELVHOST-OFFICIAL/actions/workflows/ci.yml/badge.svg)](https://github.com/kelmatixs/KELVHOST-OFFICIAL/actions)
+
 
 [**Get your session**](https://kelmatixs.vercel.app) &nbsp;·&nbsp; [**Deploy guide**](docs/DEPLOY.md) &nbsp;·&nbsp; [**Configuration**](docs/CONFIGURATION.md) &nbsp;·&nbsp; [**Troubleshooting**](docs/TROUBLESHOOTING.md) &nbsp;·&nbsp; [**Community**](https://chat.whatsapp.com/D1cxu219TR70FRzITua3Eo?s=cl&p=a&iam=2)
 
