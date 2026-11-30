@@ -8,9 +8,9 @@
 [![Pair](https://img.shields.io/badge/Get%20Session-Pair%20Now-C9A227?style=for-the-badge)](https://kelmatixs.vercel.app)
 [![Node](https://img.shields.io/badge/Node.js-%E2%89%A5%2020-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
 
-[![Stars](https://img.shields.io/github/stars/KELMATIXS/KELVHOST?style=social)](https://github.com/kelmatixs/KELVHOST-OFFICIAL/stargazers)
-[![Forks](https://img.shields.io/github/forks/KELMATIXS/KELVHOST?style=social)](https://github.com/kelmatixs/KELVHOST-OFFICIAL/fork)
-[![Last commit](https://img.shields.io/github/last-commit/KELMATIXS/KELVHOST?color=blue)](https://github.com/kelmatixs/KELVHOST-OFFICIAL/commits/main)
+[![Stars](https://img.shields.io/github/stars/KELMATIXS/KELVHOST?style=social)](https://github.com/kelmatixs/KELVHOST-OFFICIAL-OFFICIAL/stargazers)
+[![Forks](https://img.shields.io/github/forks/KELMATIXS/KELVHOST?style=social)](https://github.com/kelmatixs/KELVHOST-OFFICIAL-OFFICIAL/forks)
+[![Last commit](https://img.shields.io/github/last-commit/KELMATIXS/KELVHOST?color=blue)](https://github.com/kelmatixs/KELVHOST-OFFICIAL-OFFICIAL/commits/main)
 
 
 [**Get your session**](https://kelmatixs.vercel.app) &nbsp;·&nbsp; [**Deploy guide**](docs/DEPLOY.md) &nbsp;·&nbsp; [**Configuration**](docs/CONFIGURATION.md) &nbsp;·&nbsp; [**Troubleshooting**](docs/TROUBLESHOOTING.md) &nbsp;·&nbsp; [**Community**](https://chat.whatsapp.com/D1cxu219TR70FRzITua3Eo?s=cl&p=a&iam=2)
