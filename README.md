@@ -4,7 +4,7 @@
 
 ### A fast, self-hosted WhatsApp bot: music and video, AI chat, stickers, games and group tools, view once and more.
 
-[![WhatsApp Group](https://img.shields.io/badge/WhatsApp-Community-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](coming soon)
+[![WhatsApp Group(coming soon)](https://img.shields.io/badge/WhatsApp-Community-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)]()
 [![Pair](https://img.shields.io/badge/Get%20Session-Pair%20Now-C9A227?style=for-the-badge)](https://kelmatixs.vercel.app)
 [![Node](https://img.shields.io/badge/Node.js-%E2%89%A5%2020-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
 
