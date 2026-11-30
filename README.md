@@ -2,9 +2,9 @@
 
 <img src="docs/banner.svg" alt="KELVBOT WhatsApp Bot" width="100%">
 
-### A fast, self-hosted WhatsApp bot: music and video, AI chat, stickers, games and group tools.
+### A fast, self-hosted WhatsApp bot: music and video, AI chat, stickers, games and group tools, view once and more.
 
-[![WhatsApp Group](https://img.shields.io/badge/WhatsApp-Community-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://chat.whatsapp.com/D1cxu219TR70FRzITua3Eo?s=cl&p=a&iam=2)
+[![WhatsApp Group](https://img.shields.io/badge/WhatsApp-Community-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](coming soon)
 [![Pair](https://img.shields.io/badge/Get%20Session-Pair%20Now-C9A227?style=for-the-badge)](https://kelmatixs.vercel.app)
 [![Node](https://img.shields.io/badge/Node.js-%E2%89%A5%2020-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
 
@@ -33,7 +33,7 @@ KELVBOT runs on **your own WhatsApp number**. You pair it once, deploy it on a h
 | 🧰 **Tools and info** | 170+ everyday tools and lookups: converters, text tools, weather, QR codes, translation and more |
 | 🎨 **11 menu styles** | Numbered, phone-friendly menus you can switch with `.setmenustyle` |
 
-**528 commands in total:** 461 for everyone and 67 that only the owner can see and use. Run `.menu` once the bot is connected. The public list is also in [`docs/commands.json`](docs/commands.json).
+**528 commands in total and more on the way with each update:** Run `.menu` once the bot is connected. The public list is also in [`docs/commands.json`](docs/commands.json).
 
 ---
 
