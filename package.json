@@ -33,6 +33,7 @@
   },
   "dependencies": {
     "@kelvdra/scraper": "latest",
+    "@malakaofc/yts-search": "^1.0.5",
     "@pontalabs/ytdl": "latest",
     "adm-zip": "^0.5.16",
     "baileys": "latest",
