@@ -1,9 +1,0 @@
-node_modules/
-dist/
-.env
-*.log
-.DS_Store
-Thumbs.db
-# everything the bot creates while running: settings, WhatsApp session, saved data, downloads
-data/*
-!data/.gitkeep

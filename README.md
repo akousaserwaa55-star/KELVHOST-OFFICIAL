@@ -8,9 +8,9 @@
 [![Pair](https://img.shields.io/badge/Get%20Session-Pair%20Now-C9A227?style=for-the-badge)](https://kelmatixs.vercel.app)
 [![Node](https://img.shields.io/badge/Node.js-%E2%89%A5%2020-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org)
 
-[![Stars](https://img.shields.io/github/stars/KELMATIXS/KELVHOST?style=social)](https://github.com/kelmatixs/KELVHOST-OFFICIAL-OFFICIAL/stargazers)
-[![Forks](https://img.shields.io/github/forks/KELMATIXS/KELVHOST?style=social)](https://github.com/kelmatixs/KELVHOST-OFFICIAL-OFFICIAL/forks)
-[![Last commit](https://img.shields.io/github/last-commit/KELMATIXS/KELVHOST?color=blue)](https://github.com/kelmatixs/KELVHOST-OFFICIAL-OFFICIAL/commits/main)
+[![Stars](https://img.shields.io/github/stars/KELMATIXS/KELVHOST?style=social)](https://github.com/kelmatixs/KELVHOST-OFFICIAL/stargazers)
+[![Forks](https://img.shields.io/github/forks/KELMATIXS/KELVHOST?style=social)](https://github.com/kelmatixs/KELVHOST-OFFICIAL/forks)
+[![Last commit](https://img.shields.io/github/last-commit/KELMATIXS/KELVHOST?color=blue)](https://github.com/kelmatixs/KELVHOST-OFFICIAL/commits/main)
 
 
 [**Get your session**](https://kelmatixs.vercel.app) &nbsp;·&nbsp; [**Deploy guide**](docs/DEPLOY.md) &nbsp;·&nbsp; [**Configuration**](docs/CONFIGURATION.md) &nbsp;·&nbsp; [**Troubleshooting**](docs/TROUBLESHOOTING.md) &nbsp;·&nbsp; [**Community**](https://chat.whatsapp.com/D1cxu219TR70FRzITua3Eo?s=cl&p=a&iam=2)
@@ -51,9 +51,9 @@ KELVBOT runs on **your own WhatsApp number**. You pair it once, deploy it on a h
 
 <div align="center">
 
-[![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/kelmatixs/KELVHOST-OFFICIAL)
+[![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/KELMATIXS/KELVHOST)
 &nbsp;
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/kelmatixs/KELVHOST-OFFICIAL)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/KELMATIXS/KELVHOST)
 
 </div>
 
@@ -81,7 +81,7 @@ Send **`.menu`** to the bot. On the first connection the bot also sends a welcom
 Needs **Node.js 20 or newer**. `ffmpeg` is installed automatically through `ffmpeg-static` when possible (needed for stickers, voice notes and video).
 
 ```bash
-git clone https://github.com/kelmatixs/KELVHOST-OFFICIAL.git
+git clone https://github.com/KELMATIXS/KELVHOST.git
 cd KELVHOST
 npm install
 SESSION_ID="KELV~XXXX-XXXX-XXXX-XXXX" npm start

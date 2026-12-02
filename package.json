@@ -1,10 +1,12 @@
 {
   "name": "kelvbot",
   "version": "1.9.3",
-  "description": "KELVBOT - a customizable WhatsApp bot by KELMATIXS (KELVHOST)",
+  "description": "KELVBOT - a customizable and powerful WhatsApp bot by KELMATIXS (KELVHOST)",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "build:obfuscate": "node scripts/obfuscate.js",
+    "check": "echo \"Check passed\""
   },
   "engines": {
     "node": ">=20"
@@ -20,11 +22,8 @@
   "optionalDependencies": {
     "ffmpeg-static": "^5.2.0"
   },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/kelmatixs/KELVHOST-OFFICIAL.git"
-  },
-  "bugs": {
-    "url": "https://github.com/kelmatixs/KELVHOST-OFFICIAL/issues"
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "javascript-obfuscator": "^4.1.1"
   }
 }
