@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1146" width="1200" height="1146" role="img" aria-label="Fan favourites: view once, profile pictures, statuses and stickers">
+<title>Fan favourites: view once, profile pictures, statuses and stickers</title>
+<defs>
+<linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080d20"/><stop offset="1" stop-color="#11143a"/></linearGradient>
+<linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3ef0b6"/><stop offset="0.5" stop-color="#4aa8ff"/><stop offset="1" stop-color="#a77bff"/></linearGradient>
+<linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#9fc2ff" stop-opacity="0.16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="clip"><rect width="1200" height="1146" rx="20"/></clipPath>
+</defs>
+<style>
+text{font-family:'Segoe UI','SF Pro Display',-apple-system,Helvetica,Arial,sans-serif}
+.in{opacity:0;animation:in .75s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.inl{opacity:0;animation:inl .75s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes inl{from{opacity:0;transform:translateX(-26px)}to{opacity:1;transform:none}}
+.run{fill:none;stroke:url(#acc);stroke-width:2;stroke-linecap:round;stroke-dasharray:10 90;animation:run 7s linear infinite}
+@keyframes run{to{stroke-dashoffset:-100}}
+.sweep{animation:sweep 6s ease-in-out infinite}
+@keyframes sweep{0%,25%{transform:translateX(-400px)}75%,100%{transform:translateX(1300px)}}
+.pulse{animation:pl 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pl{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.7);opacity:.35}}
+.h{font-size:30px;font-weight:800;fill:#f1f5ff}
+.t{font-size:19px;font-weight:700;fill:#f1f5ff}
+.d{font-size:15.5px;fill:#a9b8e4}
+.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:15px;font-weight:600;fill:#d7e4ff}
+.pill{font-size:11.5px;font-weight:800;letter-spacing:1px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1200" height="1146" fill="url(#pbg)"/>
+<rect x="0.5" y="0.5" width="1199" height="1145" rx="20" fill="none" stroke="#7aa2ff" stroke-opacity="0.22"/>
+<g transform="translate(40 40)"><g class="in" style="animation-delay:0.00s"><text x="0" y="30" font-size="26">👁</text><text class="t" x="42" y="30" style="font-size:24px">View once, saved</text><rect x="0" y="44" width="1120" height="2" rx="1" fill="url(#acc)" fill-opacity=".55"/></g></g>
+<g transform="translate(40 104)"><g class="inl" style="animation-delay:0.35s">
+<rect width="1120" height="62" rx="12" fill="#ffffff" fill-opacity="0.04"/><rect width="4" height="62" rx="2" fill="#f5c451"/>
+<rect x="20" y="19" width="74" height="24" rx="12" fill="#f5c451" fill-opacity=".14" stroke="#f5c451" stroke-opacity=".5"/><text class="pill" x="57" y="35" text-anchor="middle" fill="#f5c451">YOU</text>
+<rect x="110" y="16" width="57" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="124" y="36">.vv</text>
+<text class="d" x="548" y="30">Reply to a view-once photo, video or voice note and the bot saves it to</text><text class="d" x="548" y="50">your own chat. Nobody sees you do it.</text></g></g>
+<g transform="translate(40 174)"><g class="inl" style="animation-delay:0.45s">
+<rect width="1120" height="62" rx="12" fill="#ffffff" fill-opacity="0.04"/><rect width="4" height="62" rx="2" fill="#f5c451"/>
+<rect x="20" y="19" width="74" height="24" rx="12" fill="#f5c451" fill-opacity=".14" stroke="#f5c451" stroke-opacity=".5"/><text class="pill" x="57" y="35" text-anchor="middle" fill="#f5c451">YOU</text>
+<rect x="110" y="16" width="204" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="124" y="36">reply with an emoji</text>
+<text class="d" x="548" y="30">Reply with 👍 😂 😭 🥳 😎 🎉 🎯 🚀 💾 or 📥 and it is saved. Faster</text><text class="d" x="548" y="50">than typing.</text></g></g>
+<g transform="translate(40 244)"><g class="inl" style="animation-delay:0.55s">
+<rect width="1120" height="42" rx="12" fill="#ffffff" fill-opacity="0.04"/><rect width="4" height="42" rx="2" fill="#f5c451"/>
+<rect x="20" y="9" width="74" height="24" rx="12" fill="#f5c451" fill-opacity=".14" stroke="#f5c451" stroke-opacity=".5"/><text class="pill" x="57" y="25" text-anchor="middle" fill="#f5c451">YOU</text>
+<rect x="110" y="6" width="213" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="124" y="26">reply with a sticker</text>
+<text class="d" x="548" y="30">Any sticker works as the save button too.</text></g></g>
+<g transform="translate(40 294)"><g class="inl" style="animation-delay:0.65s">
+<rect width="1120" height="42" rx="12" fill="#ffffff" fill-opacity="0.04"/><rect width="4" height="42" rx="2" fill="#f5c451"/>
+<rect x="20" y="9" width="74" height="24" rx="12" fill="#f5c451" fill-opacity=".14" stroke="#f5c451" stroke-opacity=".5"/><text class="pill" x="57" y="25" text-anchor="middle" fill="#f5c451">YOU</text>
+<rect x="110" y="6" width="176" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="124" y="26">.autoviewonce on</text>
+<text class="d" x="548" y="30">Fully automatic: every view-once sent to the bot lands in your chat.</text></g></g>
+<g transform="translate(40 344)"><g class="inl" style="animation-delay:0.75s">
+<rect width="1120" height="62" rx="12" fill="#ffffff" fill-opacity="0.04"/><rect width="4" height="62" rx="2" fill="#3ef0b6"/>
+<rect x="20" y="19" width="74" height="24" rx="12" fill="#3ef0b6" fill-opacity=".14" stroke="#3ef0b6" stroke-opacity=".5"/><text class="pill" x="57" y="35" text-anchor="middle" fill="#3ef0b6">ANYONE</text>
+<rect x="110" y="16" width="176" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="124" y="36">.antiviewonce on</text>
+<text class="d" x="548" y="30">Shows view-once media openly in the chat (group admins, or the owner</text><text class="d" x="548" y="50">in private).</text></g></g>
+<g transform="translate(40 436)"><g class="in" style="animation-delay:0.60s"><text x="0" y="30" font-size="26">🖼</text><text class="t" x="42" y="30" style="font-size:24px">Pictures and statuses</text><rect x="0" y="44" width="1120" height="2" rx="1" fill="url(#acc)" fill-opacity=".55"/></g></g>
+<g transform="translate(40 500)"><g class="inl" style="animation-delay:0.95s">
+<rect width="1120" height="62" rx="12" fill="#ffffff" fill-opacity="0.04"/><rect width="4" height="62" rx="2" fill="#3ef0b6"/>
+<rect x="20" y="19" width="74" height="24" rx="12" fill="#3ef0b6" fill-opacity=".14" stroke="#3ef0b6" stroke-opacity=".5"/><text class="pill" x="57" y="35" text-anchor="middle" fill="#3ef0b6">ANYONE</text>
+<rect x="110" y="16" width="85" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="124" y="36">.getpp</text>
+<text class="d" x="548" y="30">Full-size profile picture of whoever you reply to or @mention, or of the</text><text class="d" x="548" y="50">chat you are in.</text></g></g>
+<g transform="translate(40 570)"><g class="inl" style="animation-delay:1.05s">
+<rect width="1120" height="42" rx="12" fill="#ffffff" fill-opacity="0.04"/><rect width="4" height="42" rx="2" fill="#f5c451"/>
+<rect x="20" y="9" width="74" height="24" rx="12" fill="#f5c451" fill-opacity=".14" stroke="#f5c451" stroke-opacity=".5"/><text class="pill" x="57" y="25" text-anchor="middle" fill="#f5c451">YOU</text>
+<rect x="110" y="6" width="158" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="124" y="26">.autostatus on</text>
+<text class="d" x="548" y="30">Saves every photo and video status to your chat.</text></g></g>
+<g transform="translate(40 620)"><g class="inl" style="animation-delay:1.15s">
+<rect width="1120" height="42" rx="12" fill="#ffffff" fill-opacity="0.04"/><rect width="4" height="42" rx="2" fill="#f5c451"/>
+<rect x="20" y="9" width="74" height="24" rx="12" fill="#f5c451" fill-opacity=".14" stroke="#f5c451" stroke-opacity=".5"/><text class="pill" x="57" y="25" text-anchor="middle" fill="#f5c451">YOU</text>
+<rect x="110" y="6" width="195" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="124" y="26">.autoviewstatus on</text>
+<text class="d" x="548" y="30">Watches statuses for you. Add .autolikestatus on to leave a ❤️.</text></g></g>
+<g transform="translate(40 670)"><g class="inl" style="animation-delay:1.25s">
+<rect width="1120" height="42" rx="12" fill="#ffffff" fill-opacity="0.04"/><rect width="4" height="42" rx="2" fill="#3ef0b6"/>
+<rect x="20" y="9" width="74" height="24" rx="12" fill="#3ef0b6" fill-opacity=".14" stroke="#3ef0b6" stroke-opacity=".5"/><text class="pill" x="57" y="25" text-anchor="middle" fill="#3ef0b6">ANYONE</text>
+<rect x="110" y="6" width="158" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="124" y="26">.antidelete on</text>
+<text class="d" x="548" y="30">Shows messages people delete.</text></g></g>
+<g transform="translate(40 742)"><g class="in" style="animation-delay:1.10s"><text x="0" y="30" font-size="26">🎨</text><text class="t" x="42" y="30" style="font-size:24px">Stickers</text><rect x="0" y="44" width="1120" height="2" rx="1" fill="url(#acc)" fill-opacity=".55"/></g></g>
+<g transform="translate(40 806)"><g class="inl" style="animation-delay:1.45s">
+<rect width="1120" height="42" rx="12" fill="#ffffff" fill-opacity="0.04"/><rect width="4" height="42" rx="2" fill="#3ef0b6"/>
+<rect x="20" y="9" width="74" height="24" rx="12" fill="#3ef0b6" fill-opacity=".14" stroke="#3ef0b6" stroke-opacity=".5"/><text class="pill" x="57" y="25" text-anchor="middle" fill="#3ef0b6">ANYONE</text>
+<rect x="110" y="6" width="103" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="124" y="26">.sticker</text>
+<text class="d" x="548" y="30">Photo, short video or GIF to sticker. Add crop, circle, or pack | author.</text></g></g>
+<g transform="translate(40 856)"><g class="inl" style="animation-delay:1.55s">
+<rect width="1120" height="42" rx="12" fill="#ffffff" fill-opacity="0.04"/><rect width="4" height="42" rx="2" fill="#3ef0b6"/>
+<rect x="20" y="9" width="74" height="24" rx="12" fill="#3ef0b6" fill-opacity=".14" stroke="#3ef0b6" stroke-opacity=".5"/><text class="pill" x="57" y="25" text-anchor="middle" fill="#3ef0b6">ANYONE</text>
+<rect x="110" y="6" width="240" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="124" y="26">.take My Pack | My Name</text>
+<text class="d" x="548" y="30">Steal a sticker and re-pack it under your name.</text></g></g>
+<g transform="translate(40 906)"><g class="inl" style="animation-delay:1.65s">
+<rect width="1120" height="42" rx="12" fill="#ffffff" fill-opacity="0.04"/><rect width="4" height="42" rx="2" fill="#3ef0b6"/>
+<rect x="20" y="9" width="74" height="24" rx="12" fill="#3ef0b6" fill-opacity=".14" stroke="#3ef0b6" stroke-opacity=".5"/><text class="pill" x="57" y="25" text-anchor="middle" fill="#3ef0b6">ANYONE</text>
+<rect x="110" y="6" width="240" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="124" y="26">.toimg  ·  .savesticker</text>
+<text class="d" x="548" y="30">Sticker back to a picture, or to a downloadable .webp file.</text></g></g>
+<g transform="translate(40 956)"><g class="inl" style="animation-delay:1.75s">
+<rect width="1120" height="42" rx="12" fill="#ffffff" fill-opacity="0.04"/><rect width="4" height="42" rx="2" fill="#3ef0b6"/>
+<rect x="20" y="9" width="74" height="24" rx="12" fill="#3ef0b6" fill-opacity=".14" stroke="#3ef0b6" stroke-opacity=".5"/><text class="pill" x="57" y="25" text-anchor="middle" fill="#3ef0b6">ANYONE</text>
+<rect x="110" y="6" width="304" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="124" y="26">.ttp  ·  .smeme  ·  .qrsticker</text>
+<text class="d" x="548" y="30">Text, meme and QR-code stickers.</text></g></g>
+<g transform="translate(40 1006)"><g class="inl" style="animation-delay:1.85s">
+<rect width="1120" height="42" rx="12" fill="#ffffff" fill-opacity="0.04"/><rect width="4" height="42" rx="2" fill="#3ef0b6"/>
+<rect x="20" y="9" width="74" height="24" rx="12" fill="#3ef0b6" fill-opacity=".14" stroke="#3ef0b6" stroke-opacity=".5"/><text class="pill" x="57" y="25" text-anchor="middle" fill="#3ef0b6">ANYONE</text>
+<rect x="110" y="6" width="85" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="124" y="26">.spack</text>
+<text class="d" x="548" y="30">Build your own sticker packs: add, get, list.</text></g></g>
+<g transform="translate(40 1056)"><g class="inl" style="animation-delay:1.95s">
+<rect width="1120" height="42" rx="12" fill="#ffffff" fill-opacity="0.04"/><rect width="4" height="42" rx="2" fill="#f5c451"/>
+<rect x="20" y="9" width="74" height="24" rx="12" fill="#f5c451" fill-opacity=".14" stroke="#f5c451" stroke-opacity=".5"/><text class="pill" x="57" y="25" text-anchor="middle" fill="#f5c451">YOU</text>
+<rect x="110" y="6" width="176" height="30" rx="8" fill="#0a0f26" stroke="#7aa2ff" stroke-opacity=".3"/><text class="m" x="124" y="26">.autosticker all</text>
+<text class="d" x="548" y="30">Every picture sent to the bot turns into a sticker on its own.</text></g></g><rect class="sweep" x="0" y="0" width="300" height="1146" fill="url(#sw)" transform="skewX(-18)"/>
+</g></svg>
